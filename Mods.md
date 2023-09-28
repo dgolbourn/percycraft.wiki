@@ -26,9 +26,9 @@ Here is a list of the mods currently installed on Percycraft
 
     press G for voice chat groups
 
-### World map
+### [World map](http://pcraft.co.uk:8080)
 
-    See the world map and player locations pcraft.co.uk:8080
+    See the world map and player locations
 
 ### Other things:
 
