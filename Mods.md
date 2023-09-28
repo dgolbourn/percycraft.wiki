@@ -28,7 +28,7 @@ Here is a list of the mods currently installed on Percycraft
 
 ### World map
 
-    See the world map and player locations [here](http://pcraft.co.uk:8080)
+    See the world map and player locations pcraft.co.uk:8080
 
 ### Other things:
 
