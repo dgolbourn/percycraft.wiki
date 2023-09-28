@@ -2,23 +2,23 @@ Here is a list of the mods currently installed on Percycraft
 
 ### Set the colour of your player name:
 
-`    /trigger color`
+    /trigger color
 
 ### Calculate your position in the other dimension:
 
-`    /trigger nc_inNether`
+    /trigger nc_inNether
 
-`    /trigger nc_inOverworld`
+    /trigger nc_inOverworld
 
 ### Toggle durability warning
 
-`    /trigger duraPing`
+    /trigger duraPing
 
 ### Lots of tools to: track other players, set locations, find your death
 
-`    /hud`
+    /hud
 
-`    /dest`
+    /dest
 
 ### Voice chat!
 
