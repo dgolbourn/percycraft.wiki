@@ -26,7 +26,7 @@ press G for voice chat groups
 
 ### World map
 
-See the world map and player locations [here](pcraft.co.uk:8080)
+See the world map and player locations [here](http://pcraft.co.uk:8080)
 
 ### Other things:
 
