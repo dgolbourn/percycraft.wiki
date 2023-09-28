@@ -1,3 +1,5 @@
+Here is a list of the mods currently installed on Percycraft
+
 ### Set the colour of your player name:
 
 `/trigger color`
