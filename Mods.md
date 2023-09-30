@@ -58,7 +58,7 @@ See the world map and player locations [here](http://pcraft.co.uk:8080)
 
     Rotten flesh can be made in to leather
 
-    Note blocks, lodestones, bee nests, brewing stands, observers, dispensers, droppers and hoppers have better visual aids to their function
+    Note blocks, lodestones, bee nests, brewing stands, observers, dispensers, droppers and hoppers have visual aids to their function
 
     Suspicious sand is obvious
 
