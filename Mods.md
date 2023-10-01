@@ -66,4 +66,4 @@ See the world map and player locations [here](http://pcraft.co.uk:8080)
 
     Totems and shields don't crowd your view
     
-    
+    Beware the blood moon
