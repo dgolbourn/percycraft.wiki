@@ -1,4 +1,4 @@
-Here is a list of the modifications to Percycraft
+Percycraft features the following modifications to Minecraft
 
 ### Set the colour of your player name:
 
