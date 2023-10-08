@@ -65,5 +65,3 @@ See the world map and player locations [here](http://pcraft.co.uk:8080)
     The hot bar is numbered
 
     Totems and shields don't crowd your view
-    
-    Beware the blood moon
