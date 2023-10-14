@@ -26,6 +26,10 @@ Percycraft features the following modifications to Minecraft
 
     press G for voice chat groups
 
+### Litematica
+
+    press M for Litematica schematics fun
+
 ### World map
 
 See the world map and player locations [here](http://pcraft.co.uk:8080)
