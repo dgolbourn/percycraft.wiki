@@ -60,7 +60,7 @@ See the world map and player locations [here](http://pcraft.co.uk:8080)
 
     The ping is colourful
 
-    Rotten flesh can be made in to leather
+    Rotten flesh can be smelted in to leather
 
     Note blocks, lodestones, bee nests, brewing stands, observers, dispensers, droppers and hoppers have visual aids to their function
 
